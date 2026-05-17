@@ -1,0 +1,5 @@
+chromadb
+bm25s
+sentence-transformers
+torch
+numpy
